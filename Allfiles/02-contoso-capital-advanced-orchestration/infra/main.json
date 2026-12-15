@@ -4,8 +4,8 @@
   "metadata": {
     "_generator": {
       "name": "bicep",
-      "version": "0.47.16.16243",
-      "templateHash": "8566943002394385540"
+      "version": "0.48.1.52935",
+      "templateHash": "12501488849156590152"
     }
   },
   "parameters": {
@@ -75,7 +75,8 @@
         "displayName": "[variables('projectName')]"
       },
       "dependsOn": [
-        "[resourceId('Microsoft.CognitiveServices/accounts', variables('accountName'))]"
+        "[resourceId('Microsoft.CognitiveServices/accounts', variables('accountName'))]",
+        "[resourceId('Microsoft.CognitiveServices/accounts/deployments', variables('accountName'), parameters('modelDeploymentName'))]"
       ]
     },
     {

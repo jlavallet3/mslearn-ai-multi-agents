@@ -3,24 +3,24 @@ INFO ManagedIdentityCredential will use IMDS
 INFO Request URL: 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=REDACTED'
 Request method: 'GET'
 Request headers:
-    'x-ms-client-request-id': '09c4bad7-bdd7-11f1-be34-6ca10057e64d'
-    'User-Agent': 'azsdk-python-identity/1.26.0 Python/3.13.15 (Windows-11-10.0.26310-SP0)'
+    'x-ms-client-request-id': '08af9ea2-f720-11f1-a75e-9cb150b690f8'
+    'User-Agent': 'azsdk-python-identity/1.27.1 Python/3.13.15 (Windows-11-10.0.26300-SP0)'
 No body was attached to the request
 INFO DefaultAzureCredential acquired a token from AzureCliCredential
-INFO Request URL: 'https://fdryn7erdxwipj7ai.services.ai.azure.com/api/projects/lab02-lab02-83114b/agents/market-spoke/versions?api-version=v1'
+INFO Request URL: 'https://fdry47ujawiuggepa.services.ai.azure.com/api/projects/lab02-lab02/agents/market-spoke/versions?api-version=v1'
 Request method: 'POST'
 Request headers:
     'Content-Type': 'application/json'
     'Content-Length': '145'
     'Accept': 'application/json'
-    'x-ms-client-request-id': '09c4a312-bdd7-11f1-aa95-6ca10057e64d'
-    'User-Agent': 'azsdk-python-ai-projects/2.7.0 Python/3.13.15 (Windows-11-10.0.26310-SP0)'
+    'x-ms-client-request-id': '08af7d86-f720-11f1-abcf-9cb150b690f8'
+    'User-Agent': 'azsdk-python-ai-projects/2.12.0 Python/3.13.15 (Windows-11-10.0.26300-SP0)'
     'Authorization': 'REDACTED'
 A body is sent with the request
 INFO Response status: 200
 Response headers:
     'Content-Type': 'application/json; charset=utf-8'
-    'Date': 'Thu, 01 Oct 2026 20:31:14 GMT'
+    'Date': 'Sun, 13 Dec 2026 18:07:20 GMT'
     'Server': 'istio-envoy'
     'Access-Control-Expose-Headers': 'REDACTED'
     'Content-Encoding': 'REDACTED'
@@ -31,24 +31,25 @@ Response headers:
     'x-request-id': 'REDACTED'
     'api-supported-versions': 'REDACTED'
     'azureml-served-by-cluster': 'REDACTED'
+    'x-http2-stream-id': 'REDACTED'
     'apim-request-id': 'REDACTED'
     'Strict-Transport-Security': 'REDACTED'
     'X-Content-Type-Options': 'REDACTED'
     'x-ms-region': 'REDACTED'
-INFO Request URL: 'https://fdryn7erdxwipj7ai.services.ai.azure.com/api/projects/lab02-lab02-83114b/agents/risk-spoke/versions?api-version=v1'
+INFO Request URL: 'https://fdry47ujawiuggepa.services.ai.azure.com/api/projects/lab02-lab02/agents/risk-spoke/versions?api-version=v1'
 Request method: 'POST'
 Request headers:
     'Content-Type': 'application/json'
     'Content-Length': '138'
     'Accept': 'application/json'
-    'x-ms-client-request-id': '0cc28dc2-bdd7-11f1-a36b-6ca10057e64d'
-    'User-Agent': 'azsdk-python-ai-projects/2.7.0 Python/3.13.15 (Windows-11-10.0.26310-SP0)'
+    'x-ms-client-request-id': '09f6f92b-f720-11f1-adab-9cb150b690f8'
+    'User-Agent': 'azsdk-python-ai-projects/2.12.0 Python/3.13.15 (Windows-11-10.0.26300-SP0)'
     'Authorization': 'REDACTED'
 A body is sent with the request
 INFO Response status: 200
 Response headers:
     'Content-Type': 'application/json; charset=utf-8'
-    'Date': 'Thu, 01 Oct 2026 20:31:15 GMT'
+    'Date': 'Sun, 13 Dec 2026 18:07:20 GMT'
     'Server': 'istio-envoy'
     'Access-Control-Expose-Headers': 'REDACTED'
     'Content-Encoding': 'REDACTED'
@@ -59,24 +60,25 @@ Response headers:
     'x-request-id': 'REDACTED'
     'api-supported-versions': 'REDACTED'
     'azureml-served-by-cluster': 'REDACTED'
+    'x-http2-stream-id': 'REDACTED'
     'apim-request-id': 'REDACTED'
     'Strict-Transport-Security': 'REDACTED'
     'X-Content-Type-Options': 'REDACTED'
     'x-ms-region': 'REDACTED'
-INFO Request URL: 'https://fdryn7erdxwipj7ai.services.ai.azure.com/api/projects/lab02-lab02-83114b/agents/compliance-spoke/versions?api-version=v1'
+INFO Request URL: 'https://fdry47ujawiuggepa.services.ai.azure.com/api/projects/lab02-lab02/agents/compliance-spoke/versions?api-version=v1'
 Request method: 'POST'
 Request headers:
     'Content-Type': 'application/json'
     'Content-Length': '150'
     'Accept': 'application/json'
-    'x-ms-client-request-id': '0cd68ff7-bdd7-11f1-a654-6ca10057e64d'
-    'User-Agent': 'azsdk-python-ai-projects/2.7.0 Python/3.13.15 (Windows-11-10.0.26310-SP0)'
+    'x-ms-client-request-id': '0a068114-f720-11f1-b6ce-9cb150b690f8'
+    'User-Agent': 'azsdk-python-ai-projects/2.12.0 Python/3.13.15 (Windows-11-10.0.26300-SP0)'
     'Authorization': 'REDACTED'
 A body is sent with the request
 INFO Response status: 200
 Response headers:
     'Content-Type': 'application/json; charset=utf-8'
-    'Date': 'Thu, 01 Oct 2026 20:31:15 GMT'
+    'Date': 'Sun, 13 Dec 2026 18:07:20 GMT'
     'Server': 'istio-envoy'
     'Access-Control-Expose-Headers': 'REDACTED'
     'Content-Encoding': 'REDACTED'
@@ -87,24 +89,25 @@ Response headers:
     'x-request-id': 'REDACTED'
     'api-supported-versions': 'REDACTED'
     'azureml-served-by-cluster': 'REDACTED'
+    'x-http2-stream-id': 'REDACTED'
     'apim-request-id': 'REDACTED'
     'Strict-Transport-Security': 'REDACTED'
     'X-Content-Type-Options': 'REDACTED'
     'x-ms-region': 'REDACTED'
-INFO Request URL: 'https://fdryn7erdxwipj7ai.services.ai.azure.com/api/projects/lab02-lab02-83114b/agents/research-supervisor/versions?api-version=v1'
+INFO Request URL: 'https://fdry47ujawiuggepa.services.ai.azure.com/api/projects/lab02-lab02/agents/research-supervisor/versions?api-version=v1'
 Request method: 'POST'
 Request headers:
     'Content-Type': 'application/json'
     'Content-Length': '167'
     'Accept': 'application/json'
-    'x-ms-client-request-id': '0ce8a754-bdd7-11f1-871f-6ca10057e64d'
-    'User-Agent': 'azsdk-python-ai-projects/2.7.0 Python/3.13.15 (Windows-11-10.0.26310-SP0)'
+    'x-ms-client-request-id': '0a1ca500-f720-11f1-ac5d-9cb150b690f8'
+    'User-Agent': 'azsdk-python-ai-projects/2.12.0 Python/3.13.15 (Windows-11-10.0.26300-SP0)'
     'Authorization': 'REDACTED'
 A body is sent with the request
 INFO Response status: 200
 Response headers:
     'Content-Type': 'application/json; charset=utf-8'
-    'Date': 'Thu, 01 Oct 2026 20:31:15 GMT'
+    'Date': 'Sun, 13 Dec 2026 18:07:20 GMT'
     'Server': 'istio-envoy'
     'Access-Control-Expose-Headers': 'REDACTED'
     'Content-Encoding': 'REDACTED'
@@ -115,6 +118,7 @@ Response headers:
     'x-request-id': 'REDACTED'
     'api-supported-versions': 'REDACTED'
     'azureml-served-by-cluster': 'REDACTED'
+    'x-http2-stream-id': 'REDACTED'
     'apim-request-id': 'REDACTED'
     'Strict-Transport-Security': 'REDACTED'
     'X-Content-Type-Options': 'REDACTED'
@@ -125,12 +129,12 @@ INFO AzureCliCredential.get_token_info succeeded
 INFO DefaultAzureCredential acquired a token from AzureCliCredential
 INFO AzureCliCredential.get_token_info succeeded
 INFO DefaultAzureCredential acquired a token from AzureCliCredential
-INFO HTTP Request: POST https://fdryn7erdxwipj7ai.services.ai.azure.com/api/projects/lab02-lab02-83114b/agents/risk-spoke/endpoint/protocols/openai/responses?api-version=v1 "HTTP/1.1 200 OK"
-INFO HTTP Request: POST https://fdryn7erdxwipj7ai.services.ai.azure.com/api/projects/lab02-lab02-83114b/agents/compliance-spoke/endpoint/protocols/openai/responses?api-version=v1 "HTTP/1.1 200 OK"
-INFO HTTP Request: POST https://fdryn7erdxwipj7ai.services.ai.azure.com/api/projects/lab02-lab02-83114b/agents/market-spoke/endpoint/protocols/openai/responses?api-version=v1 "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://fdry47ujawiuggepa.services.ai.azure.com/api/projects/lab02-lab02/agents/risk-spoke/endpoint/protocols/openai/responses?api-version=v1 "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://fdry47ujawiuggepa.services.ai.azure.com/api/projects/lab02-lab02/agents/compliance-spoke/endpoint/protocols/openai/responses?api-version=v1 "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://fdry47ujawiuggepa.services.ai.azure.com/api/projects/lab02-lab02/agents/market-spoke/endpoint/protocols/openai/responses?api-version=v1 "HTTP/1.1 200 OK"
 INFO AzureCliCredential.get_token_info succeeded
 INFO DefaultAzureCredential acquired a token from AzureCliCredential
-INFO HTTP Request: POST https://fdryn7erdxwipj7ai.services.ai.azure.com/api/projects/lab02-lab02-83114b/agents/research-supervisor/endpoint/protocols/openai/responses?api-version=v1 "HTTP/1.1 200 OK"
+INFO HTTP Request: POST https://fdry47ujawiuggepa.services.ai.azure.com/api/projects/lab02-lab02/agents/research-supervisor/endpoint/protocols/openai/responses?api-version=v1 "HTTP/1.1 200 OK"
 {
   "pattern": "parallel",
   "quorum": {
@@ -147,15 +151,15 @@ INFO HTTP Request: POST https://fdryn7erdxwipj7ai.services.ai.azure.com/api/proj
     "accepted_evidence": [
       {
         "agent": "market-spoke",
-        "response_id": "resp_0dc52e2046f0c2b5006abec319d0d48193af62fa2f3718f287",
-        "text": "{\"market_assumptions\":[\"Fictional rate shock is the primary driver of cross-asset repricing.\",\"Balanced portfolio implies meaningful exposure to both equities and duration-sensitive fixed income.\",\"Higher rates likely pressure bond prices and valuation multiples, with potential spillover to growth equities.\",\"Credit spreads may widen if the shock is associated with tighter financial conditions.\",\"Currency and commodity effects are unspecified and should be treated as neutral unless stated otherwise.\"],\"evidence_gaps\":[\"No portfolio holdings, weights, duration, sector, or credit-quality breakdown provided.\",\"No size, direction, or persistence of the rate shock specified.\",\"No benchmark, base currency, or rebalancing policy given.\",\"No information on liquidity, leverage, hedging, or derivatives exposure.\",\"No macro context (inflation, growth, central bank reaction) to distinguish orderly repricing from stress event.\",\"No historical scenario calibration or stress-test methodology provided.\"]}",
-        "elapsed_ms": 7942
+        "response_id": "resp_018b090279bd5909006b1ededa664c87d1beef94d09abe4fe3",
+        "text": "{\"market_assumptions\":[\"The rate shock is the dominant macro driver and affects discount rates, bond prices, equity multiples, and FX via yield differentials.\",\"A balanced portfolio is assumed to have material exposure to both duration risk and equity valuation risk, with offsetting but incomplete diversification.\",\"Credit spreads and volatility may widen in stress, amplifying losses beyond the direct rate move.\",\"Liquidity conditions are assumed to remain functional but impaired, with bid-ask widening in rate-sensitive assets.\"],\"evidence_gaps\":[\"No details on portfolio composition, duration, sector/region weights, or hedging overlays.\",\"No magnitude, direction, or term-structure shape of the rate shock is specified.\",\"No information on valuation basis, benchmark, leverage, or rebalancing constraints.\",\"No data on credit quality, currency exposure, or liquidity profile of holdings.\",\"No scenario horizon, path dependency, or policy-response assumptions are provided.\"]}",
+        "elapsed_ms": 3086
       },
       {
         "agent": "risk-spoke",
-        "response_id": "resp_082bc2ced6a3f3ba006abec319b36481908d4d5875e040a23b",
-        "text": "{\"risk_drivers\":[\"Equity beta exposure to broad market selloff\",\"Duration sensitivity from rate shock impacting bond allocation\",\"Credit spread widening affecting lower-quality fixed income\",\"FX volatility if portfolio holds foreign assets\",\"Correlation spikes reducing diversification benefits\"],\"limits\":[\"Synthetic portfolio assumptions may not reflect actual holdings\",\"Stress impact depends on shock magnitude, speed, and curve shape\",\"Liquidity constraints can magnify losses in less liquid instruments\",\"Rebalancing rules and hedges are not specified\",\"Historical correlations may break under extreme scenarios\"]}",
-        "elapsed_ms": 7718
+        "response_id": "resp_0ef8b1275a9b4e9c006b1ededa5f2c87d18a0083d5b8393d08",
+        "text": "{\"risk_assessment\":\"Under a fictional rate shock, a synthetic balanced portfolio\u2019s main risks are interest-rate duration losses, equity drawdown, spread widening in credit, and liquidity pressure if rebalancing is forced.\",\"risk_drivers\":[\"Duration exposure in bonds and rate-sensitive assets\",\"Equity beta and earnings sensitivity to higher discount rates\",\"Credit spread widening in lower-quality fixed income\",\"Correlation shifts causing stocks and bonds to fall together\",\"Leverage or derivatives amplifying mark-to-market moves\",\"Liquidity risk if assets must be sold during volatility\"],\"limits\":[\"Diversification can reduce idiosyncratic risk but not macro shock risk\",\"Shorter duration and higher quality tend to limit rate-shock impact\",\"Rebalancing bands and cash buffers can reduce forced trading\",\"Losses may still be material if the shock is large or abrupt\",\"Historical correlations may break down under stress\"],\"note\":\"Fictional scenario only; this is a risk summary, not investment advice.\"}",
+        "elapsed_ms": 2624
       }
     ]
   },
@@ -163,26 +167,26 @@ INFO HTTP Request: POST https://fdryn7erdxwipj7ai.services.ai.azure.com/api/proj
     {
       "agent": "market-spoke",
       "status": "success",
-      "response_id": "resp_0dc52e2046f0c2b5006abec319d0d48193af62fa2f3718f287",
-      "text": "{\"market_assumptions\":[\"Fictional rate shock is the primary driver of cross-asset repricing.\",\"Balanced portfolio implies meaningful exposure to both equities and duration-sensitive fixed income.\",\"Higher rates likely pressure bond prices and valuation multiples, with potential spillover to growth equities.\",\"Credit spreads may widen if the shock is associated with tighter financial conditions.\",\"Currency and commodity effects are unspecified and should be treated as neutral unless stated otherwise.\"],\"evidence_gaps\":[\"No portfolio holdings, weights, duration, sector, or credit-quality breakdown provided.\",\"No size, direction, or persistence of the rate shock specified.\",\"No benchmark, base currency, or rebalancing policy given.\",\"No information on liquidity, leverage, hedging, or derivatives exposure.\",\"No macro context (inflation, growth, central bank reaction) to distinguish orderly repricing from stress event.\",\"No historical scenario calibration or stress-test methodology provided.\"]}",
-      "elapsed_ms": 7942
+      "response_id": "resp_018b090279bd5909006b1ededa664c87d1beef94d09abe4fe3",
+      "text": "{\"market_assumptions\":[\"The rate shock is the dominant macro driver and affects discount rates, bond prices, equity multiples, and FX via yield differentials.\",\"A balanced portfolio is assumed to have material exposure to both duration risk and equity valuation risk, with offsetting but incomplete diversification.\",\"Credit spreads and volatility may widen in stress, amplifying losses beyond the direct rate move.\",\"Liquidity conditions are assumed to remain functional but impaired, with bid-ask widening in rate-sensitive assets.\"],\"evidence_gaps\":[\"No details on portfolio composition, duration, sector/region weights, or hedging overlays.\",\"No magnitude, direction, or term-structure shape of the rate shock is specified.\",\"No information on valuation basis, benchmark, leverage, or rebalancing constraints.\",\"No data on credit quality, currency exposure, or liquidity profile of holdings.\",\"No scenario horizon, path dependency, or policy-response assumptions are provided.\"]}",
+      "elapsed_ms": 3086
     },
     {
       "agent": "risk-spoke",
       "status": "success",
-      "response_id": "resp_082bc2ced6a3f3ba006abec319b36481908d4d5875e040a23b",
-      "text": "{\"risk_drivers\":[\"Equity beta exposure to broad market selloff\",\"Duration sensitivity from rate shock impacting bond allocation\",\"Credit spread widening affecting lower-quality fixed income\",\"FX volatility if portfolio holds foreign assets\",\"Correlation spikes reducing diversification benefits\"],\"limits\":[\"Synthetic portfolio assumptions may not reflect actual holdings\",\"Stress impact depends on shock magnitude, speed, and curve shape\",\"Liquidity constraints can magnify losses in less liquid instruments\",\"Rebalancing rules and hedges are not specified\",\"Historical correlations may break under extreme scenarios\"]}",
-      "elapsed_ms": 7718
+      "response_id": "resp_0ef8b1275a9b4e9c006b1ededa5f2c87d18a0083d5b8393d08",
+      "text": "{\"risk_assessment\":\"Under a fictional rate shock, a synthetic balanced portfolio\u2019s main risks are interest-rate duration losses, equity drawdown, spread widening in credit, and liquidity pressure if rebalancing is forced.\",\"risk_drivers\":[\"Duration exposure in bonds and rate-sensitive assets\",\"Equity beta and earnings sensitivity to higher discount rates\",\"Credit spread widening in lower-quality fixed income\",\"Correlation shifts causing stocks and bonds to fall together\",\"Leverage or derivatives amplifying mark-to-market moves\",\"Liquidity risk if assets must be sold during volatility\"],\"limits\":[\"Diversification can reduce idiosyncratic risk but not macro shock risk\",\"Shorter duration and higher quality tend to limit rate-shock impact\",\"Rebalancing bands and cash buffers can reduce forced trading\",\"Losses may still be material if the shock is large or abrupt\",\"Historical correlations may break down under stress\"],\"note\":\"Fictional scenario only; this is a risk summary, not investment advice.\"}",
+      "elapsed_ms": 2624
     },
     {
       "agent": "compliance-spoke",
       "status": "failed",
-      "response_id": "resp_00cbf3fae062f303006abec319f8bc819381241b872693fd7b",
+      "response_id": "resp_07ccafb31bcc082b006b1ededa60f887d193b270ccec029841",
       "text": null,
-      "elapsed_ms": 7717
+      "elapsed_ms": 2625
     }
   ],
-  "supervisor_response_id": "resp_0c1c4fcbed62c50c006abec3209d0c8190bddf84659c17df47",
-  "answer": "Here is a synthesis of the supplied specialist evidence for the fictional rate-shock scenario.\n\n## High-level assessment\nA synthetic balanced portfolio would likely face **broad repricing pressure** under a higher-rate shock, with the main channels being:\n\n- **Fixed income:** price declines from duration exposure\n- **Equities:** valuation multiple compression, especially for growth-sensitive or long-duration equities\n- **Credit:** possible spread widening if the shock tightens financial conditions\n- **Diversification:** may weaken if correlations rise during the shock\n\nBecause the portfolio is described only as \u201cbalanced,\u201d it is reasonable to assume it has meaningful exposure to both equities and duration-sensitive fixed income, but the actual impact cannot be quantified from the evidence provided.\n\n## Supported risk channels\nFrom the accepted evidence, the relevant risk drivers are:\n\n- **Equity beta exposure** to a broad market selloff\n- **Duration sensitivity** from the rate shock affecting bond allocations\n- **Credit spread widening** affecting lower-quality fixed income\n- **FX volatility** if foreign assets are held\n- **Correlation spikes** reducing diversification benefits\n\n## What can be inferred\nThe available evidence supports the following directional view:\n\n- **Higher rates likely pressure bond prices**\n- **Equity valuation multiples may fall**\n- **Growth equities may be more vulnerable than broader equities**\n- **Credit instruments may weaken further if tighter financial conditions accompany the shock**\n- **Portfolio resilience could be reduced if asset correlations rise**\n\n## Evidence gaps and caveats\nThe analysis is highly limited by missing information. Caveats for the missing agents/elements are:\n\n- **Missing portfolio holdings and weights:** The effect cannot be sized without knowing equity/fixed-income allocation, sector mix, duration, credit quality, and instrument types.\n- **Missing shock specification:** The direction, magnitude, duration, and curve shape of the rate shock are not provided, so stress severity cannot be assessed.\n- **Missing benchmark/base currency/rebalancing policy:** Relative performance and translation effects cannot be evaluated.\n- **Missing liquidity/leverage/derivatives data:** Losses could be materially different if leverage, illiquid assets, hedges, or embedded options are present.\n- **Missing macro context:** Without inflation, growth, and central-bank reaction details, it is not possible to distinguish orderly repricing from a stress event.\n- **Missing historical calibration/methodology:** No scenario model or empirical stress framework is given, so this is a qualitative assessment only.\n- **Missing compliance-spoke:** No compliance review is available, so I cannot assess suitability, policy constraints, or regulatory considerations.\n\n## Bottom line\nUnder a fictional higher-rate shock, a synthetic balanced portfolio would most likely experience **negative pressure on both its bond and equity sleeves**, with **possible additional losses from credit spread widening** and **reduced diversification benefits**. However, the absence of portfolio specifics and shock parameters prevents any reliable estimate of magnitude.\n\nI am not providing investment advice.",
-  "elapsed_ms": 16131
+  "supervisor_response_id": "resp_0fc4cd6376d33796006b1ededd545887d194054893c995802e",
+  "answer": "Here is a synthesis of the accepted specialist evidence for the fictional rate-shock scenario:\n\n### Core assessment\nA synthetic balanced portfolio would likely face pressure from multiple channels under a rate shock, especially:\n- **Bond/duration losses** from higher rates\n- **Equity drawdown** from higher discount rates and valuation compression\n- **Credit spread widening** in lower-quality fixed income\n- **Liquidity strain** if the shock forces trading in impaired conditions\n\nThe evidence agrees that the rate shock is the **dominant macro driver** and that in a balanced portfolio, diversification is only **partially protective** because both equity and duration exposures can be hit at the same time.\n\n### Main risk mechanisms\n- **Duration exposure:** bonds and other rate-sensitive assets would be the first source of mark-to-market losses\n- **Equity valuation risk:** higher discount rates can lower equity multiples and pressure growth-sensitive names\n- **Spread widening:** credit can lose additional value beyond the direct rate move\n- **Correlation breakdown:** stocks and bonds may fall together, reducing the usual balancing effect\n- **Liquidity impairment:** bid-ask spreads may widen, making rebalancing more costly\n\n### What can be concluded from the evidence\n- A balanced portfolio is **not immune** to a rate shock.\n- The size of the impact depends heavily on the **unknown portfolio characteristics**.\n- Shorter duration, higher quality, cash buffers, and rebalancing bands would generally reduce sensitivity, but the evidence does not permit quantifying the outcome.\n\n### Missing evidence and caveats for each missing agent\n- **Compliance-spoke:** no compliance or suitability review was supplied, so there is no evidence on whether the scenario framing, terminology, or use of the analysis meets any policy or regulatory constraints.\n\n### Missing factual inputs that prevent a more specific assessment\nThe supplied evidence explicitly lacks:\n- portfolio composition\n- duration\n- sector and region weights\n- hedging overlays\n- magnitude, direction, and curve shape of the rate shock\n- valuation basis\n- benchmark\n- leverage\n- rebalancing constraints\n- credit quality\n- currency exposure\n- liquidity profile\n- scenario horizon\n- path dependency\n- policy-response assumptions\n\n### Bottom line\nBased only on the supplied specialist evidence, a fictional rate shock would likely create **material downside risk** for a synthetic balanced portfolio through both fixed-income and equity channels, with possible amplification from spreads and liquidity stress. The actual impact cannot be estimated without the missing portfolio and scenario details.\n\nNo investment advice is provided.",
+  "elapsed_ms": 6886
 }
