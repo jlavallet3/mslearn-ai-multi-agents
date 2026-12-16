@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: src.main with arguments",
+            "type": "debugpy",
+            "request": "launch","program": "./Allfiles/03-contoso-capital-task-decomposition/src/main.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "--input",
+                "./Allfiles/03-contoso-capital-task-decomposition/assets/research-query.json"
+            ]
+        }
+    ]
+}
